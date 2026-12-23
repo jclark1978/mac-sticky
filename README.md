@@ -1,14 +1,14 @@
-# mac-sticky
+# Peel
 
-Peel is a small sticky notes app for the Mac menu bar. Press the note icon, drag down, and a new note comes off under your pointer and stays in front of your other windows.
+A small sticky notes app for the Mac menu bar. Press the note icon, drag down, and a new note comes off under your pointer and stays in front of your other windows.
 
 ## Install
 
 Needs macOS 13 or later and Apple's command line tools. The script opens their installer if they are missing.
 
 ```
-git clone https://github.com/jclark1978/mac-sticky.git
-cd mac-sticky
+git clone https://github.com/jclark1978/peel.git
+cd peel
 ./install.sh
 ```
 
